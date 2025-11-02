@@ -1,0 +1,14 @@
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\bin\Debug\net8.0\MiniApp.exe
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\bin\Debug\net8.0\MiniApp.deps.json
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\bin\Debug\net8.0\MiniApp.runtimeconfig.json
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\bin\Debug\net8.0\MiniApp.dll
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\bin\Debug\net8.0\MiniApp.pdb
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\obj\Debug\net8.0\MiniApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\obj\Debug\net8.0\MiniApp.AssemblyInfoInputs.cache
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\obj\Debug\net8.0\MiniApp.AssemblyInfo.cs
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\obj\Debug\net8.0\MiniApp.csproj.CoreCompileInputs.cache
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\obj\Debug\net8.0\MiniApp.dll
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\obj\Debug\net8.0\refint\MiniApp.dll
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\obj\Debug\net8.0\MiniApp.pdb
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\obj\Debug\net8.0\MiniApp.genruntimeconfig.cache
+C:\Users\fatimakhm\Desktop\MiniApp\MiniApp\MiniApp\obj\Debug\net8.0\ref\MiniApp.dll
